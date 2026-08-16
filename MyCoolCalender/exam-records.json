@@ -1,0 +1,37 @@
+{
+  "Records": [
+    {
+      "Id": "31ea5f5b-79ba-4f0e-b6ce-af843e3f22ab",
+      "ExamType": "Mathematics",
+      "AttemptNumber": 1,
+      "SetNumber": "1",
+      "TotalQuestions": 40,
+      "TotalAnswered": 40,
+      "TotalMissed": 8,
+      "TotalCorrect": 32,
+      "RecordedOn": "2026-08-10T18:30:00"
+    },
+    {
+      "Id": "f884f5b1-77f3-43de-a702-30155a4a0f38",
+      "ExamType": "Mathematics",
+      "AttemptNumber": 2,
+      "SetNumber": "1",
+      "TotalQuestions": 40,
+      "TotalAnswered": 40,
+      "TotalMissed": 5,
+      "TotalCorrect": 35,
+      "RecordedOn": "2026-08-13T18:30:00"
+    },
+    {
+      "Id": "4ec6ad95-3650-46c1-bf4f-f51f3727f520",
+      "ExamType": "Reading",
+      "AttemptNumber": 1,
+      "SetNumber": "S1",
+      "TotalQuestions": 30,
+      "TotalAnswered": 28,
+      "TotalMissed": 6,
+      "TotalCorrect": 22,
+      "RecordedOn": "2026-08-14T17:45:00"
+    }
+  ]
+}

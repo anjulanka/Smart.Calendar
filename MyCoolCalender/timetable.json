@@ -1,0 +1,32 @@
+{
+  "Events": [
+    {
+      "Id": "8a4f4b26-6f8a-4974-97d9-2f806ef43f7a",
+      "Title": "Math Practice",
+      "Description": "Fractions and word problems",
+      "StartTime": "2026-08-17T16:00:00",
+      "IsReminderTriggered": false
+    },
+    {
+      "Id": "73cc81db-fd31-4ea4-91eb-6b4568e8d91e",
+      "Title": "Reading Time",
+      "Description": "Read one chapter and summarize",
+      "StartTime": "2026-08-18T18:00:00",
+      "IsReminderTriggered": false
+    },
+    {
+      "Id": "4ad4d3ef-b6c3-4d38-8f28-bf88ba92df45",
+      "Title": "Science Revision",
+      "Description": "Review notes before quiz",
+      "StartTime": "2026-08-20T17:30:00",
+      "IsReminderTriggered": false
+    },
+    {
+      "Id": "4bf3e4d0-e10f-4ea5-bf25-cd5e6d2f4e41",
+      "Title": "Creative Writing",
+      "Description": "Write a short story",
+      "StartTime": "2026-08-23T10:00:00",
+      "IsReminderTriggered": false
+    }
+  ]
+}
